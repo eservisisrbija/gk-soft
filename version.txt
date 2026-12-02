@@ -1,4 +1,4 @@
-7zr.exe=20260101
+7zr.exe=20261202
 FiskalniSkener.exe=20260525
 jq.exe=20240101
 numlock.exe=20240101
